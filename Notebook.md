@@ -1,4 +1,4 @@
-# shredder design group
+# shredder design group pg 47
 
 # ideas
 1. have a single rotation device or have a double shaft
@@ -17,7 +17,11 @@
 -Speed:3,450 rpm
 -Voltage:230-240
 
-# Shredder Measurements
+
+# Measurements pg 48
+
+
+# Shredder Measurements 
 -Outside:22x28
 -inside: 10x18x10
 
@@ -33,7 +37,7 @@
 -Width:4"
 -Length:7"
 
-# Machine Space Team
+# Machine Space Team pg 52
 
 # Past Teams
 -Xavier, logan, and Xlu previous team was collection and sorting
@@ -49,7 +53,7 @@
 
 
 
-# Space / Layouts
+# Space / Layouts pg 53,54
 - our working area would be the shop excluding the robotics area
 - Shop Workspace: 19.5ft*27ft
 - Big Center Wood Table: 10.6ft*8.6ft
