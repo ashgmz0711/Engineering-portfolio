@@ -45,3 +45,16 @@
 
 # Data Collection
 - Meter Size: l*w*h(13.065"*6.37"*8.875")
+
+
+
+
+# Space / Layouts
+- our working area would be the shop excluding the robotics area
+- Shop Workspace: 19.5ft*27ft
+- Big Center Wood Table: 10.6ft*8.6ft
+- Go Kart area: 4.1ft*8.75ft
+- moving the go kart would be necessary to use the space it taking up as space for the machine
+- we will use one of the robotics rolling table to move around the shredder/machine when needed
+- robotics table measurements: 2.083ft*3.75ft
+
