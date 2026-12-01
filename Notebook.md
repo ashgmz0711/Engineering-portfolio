@@ -62,3 +62,33 @@
 - we will use one of the robotics rolling table to move around the shredder/machine when needed
 - robotics table measurements: 2.083ft*3.75ft
 
+# Basement measurements pg 55, 56
+
+# Next steps 57
+- measure hallway
+- get permission for other rooms
+- compare and contrast ALL rooms
+- start organizing
+- determine which room to use
+
+# Pros and cons for basement pg 58
+- Pros: good ventilation, already has plastic, space, power, good lighting, wide door,
+- cons: confined space, far from class, lots of junk, need mask at all time
+# compare and contrast rooms
+- compare: all rooms have same length, 3 rooms have power outlets, all rooms are dirty, all rooms have ventilation
+- contrast: one room is bigger, one room is completely sealed, need permission for 2 rooms
+
+# Basement measurements pg 59
+- Door: 4ft 2in * 3ft 10in
+- Basement Space: 26ft * 40 ft
+
+# Deciding best room pg 60
+to decide the best room we went of a point scale with different categories being: space, ventilation. distance, usability, safety, and power.
+workshop scored higher with 42 points menaing we will be using the workshop 
+* Data was based on everyone's thoughts
+- difficulties and steps: we spent all class on 11/13 and half the class on 11/17 downloading softwares * we will b using these softwares for accurate mapping and sketches of shop (currently using autocad to make layout of shop)
+
+# Software discussion pg 61
+Softwares: inventor(already know), Autocad * we needed to update inventor to the latest model on ll of our group members computers to get autodesk to work 
+
+
