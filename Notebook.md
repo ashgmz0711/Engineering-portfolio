@@ -91,4 +91,20 @@ workshop scored higher with 42 points menaing we will be using the workshop
 # Software discussion pg 61
 Softwares: inventor(already know), Autocad * we needed to update inventor to the latest model on ll of our group members computers to get autodesk to work 
 
+# Workshop Sizing pg 65
+<img width="1600" height="1280" alt="image" src="https://github.com/user-attachments/assets/adae4fc4-e8d0-47ad-b5a8-f41575c913d7" />
+-this is the workshop sizing including the electrical outlets we had previously made a sizing exactly like this just without the electrical outlets so instead of uploading 2 images i uploaded this one because it has everything the sizing image without the electrical can be found on pg 62.
+
+# Washer pg 64
+<img width="613" height="471" alt="image" src="https://github.com/user-attachments/assets/97303d40-598b-41e2-821c-c44043efc9d9" />
+
+- This is the design of the washer that will be placed in the workshop its purpose is to clean the plastic
+
+<img width="1226" height="716" alt="image" src="https://github.com/user-attachments/assets/646861c5-0159-4da7-83aa-ff3eba366215" />
+
+- this image shows where the washer will be and a scale of it ad how much space it will take
+
+
+
+
 
